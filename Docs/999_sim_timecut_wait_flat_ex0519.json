@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "source": "999.htm",
+    "exclude": "2026-05-19",
+    "trades": 5449,
+    "hold_sec": 60
+  },
+  "source_flat_stats": {
+    "max_concurrent": 29,
+    "all_flat_moments": 0,
+    "buy_flat_moments": 373,
+    "sell_flat_moments": 110
+  },
+  "baseline_net": 1849983.0,
+  "per_ticket_timecut_net": 4183349.96,
+  "per_ticket_delta": 2333366.96,
+  "wait_flat": {
+    "time_cuts": 1,
+    "wait_activations": 1,
+    "wait_resumes": 0,
+    "skipped_opens": 5446,
+    "copied_trades": 3,
+    "sync_closes": 2,
+    "missed_source_trades": 5446,
+    "missed_source_profit": 1850619.0,
+    "realized_count": 3,
+    "net": 132.06
+  },
+  "wait_flat_delta": -1849850.94,
+  "wait_side_flat": {
+    "time_cuts": 924,
+    "wait_activations": 34,
+    "wait_resumes": 33,
+    "skipped_opens": 2500,
+    "copied_trades": 2949,
+    "sync_closes": 2017,
+    "missed_source_trades": 2500,
+    "missed_source_profit": 714474.0,
+    "net": 2605638.02,
+    "realized_count": 2941
+  },
+  "wait_side_flat_delta": 755655.02,
+  "daily": [
+    {
+      "date": "2026-05-13",
+      "trades": 245,
+      "base": 45100.0,
+      "sim_net": 132.0,
+      "delta": -44968.0,
+      "missed_profit": 45736.0,
+      "missed_count": 242
+    },
+    {
+      "date": "2026-05-14",
+      "trades": 875,
+      "base": 267732.0,
+      "sim_net": 0,
+      "delta": -267732.0,
+      "missed_profit": 267732.0,
+      "missed_count": 875
+    },
+    {
+      "date": "2026-05-15",
+      "trades": 1298,
+      "base": 467665.0,
+      "sim_net": 0,
+      "delta": -467665.0,
+      "missed_profit": 467665.0,
+      "missed_count": 1298
+    },
+    {
+      "date": "2026-05-18",
+      "trades": 1620,
+      "base": 470664.0,
+      "sim_net": 0,
+      "delta": -470664.0,
+      "missed_profit": 470664.0,
+      "missed_count": 1620
+    },
+    {
+      "date": "2026-05-20",
+      "trades": 1139,
+      "base": 494026.0,
+      "sim_net": 0,
+      "delta": -494026.0,
+      "missed_profit": 494026.0,
+      "missed_count": 1139
+    },
+    {
+      "date": "2026-05-21",
+      "trades": 272,
+      "base": 104796.0,
+      "sim_net": 0,
+      "delta": -104796.0,
+      "missed_profit": 104796.0,
+      "missed_count": 272
+    }
+  ]
+}

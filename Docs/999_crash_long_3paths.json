@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "generated": "2026-05-25T03:32:15",
+    "source_lot": 0.03,
+    "hold_minutes": 20,
+    "rules": "1min loss cut, CD=0, skip source lot > 0.03"
+  },
+  "results": [
+    {
+      "pattern": "V字回復（5/19実足ベース）",
+      "pattern_id": "A_v_recovery",
+      "entry_price": 4491.84,
+      "crash_low": 4470.145,
+      "drop_usd": 21.69,
+      "source_hold_20m_jpy": -3318.0,
+      "receiver_1m_cut_jpy": -425.0,
+      "receiver_cut_at_min": 1.0,
+      "receiver_hold_20m_jpy": -3318.0,
+      "receiver_plus_nanpin_jpy": -2550.0,
+      "hfm_1m_cut": -240.0,
+      "hfm_hold": -1872.0,
+      "hfm_source": -1872.0,
+      "nanpin_events": [
+        {
+          "t_min": 2.0,
+          "source_lot": 0.05,
+          "action": "skip (>0.03)",
+          "pnl_if_copied": 5804.974999999829,
+          "receiver_pnl": 0.0
+        },
+        {
+          "t_min": 5.0,
+          "source_lot": 0.03,
+          "action": "copy (CD=0)",
+          "pnl_if_held": -31.349999999828924,
+          "receiver_pnl": -2125.52999999992,
+          "cut_at_1m": true
+        }
+      ],
+      "timeline": [
+        {
+          "t_min": 0,
+          "price": 4491.835,
+          "source_pnl": -2.0,
+          "receiver_if_cut_1m_only": -2.0
+        },
+        {
+          "t_min": 1,
+          "price": 4490.485,
+          "source_pnl": -425.0,
+          "receiver_if_cut_1m_only": -425.0
+        },
+        {
+          "t_min": 2,
+          "price": 4470.145,
+          "source_pnl": -6801.0,
+          "receiver_if_cut_1m_only": -425.0
+        },
+        {
+          "t_min": 3,
+          "price": 4482.535,
+          "source_pnl": -2917.0,
+          "receiver_if_cut_1m_only": -425.0
+        },
+        {
+          "t_min": 5,
+          "price": 4481.355,
+          "source_pnl": -3287.0,
+          "receiver_if_cut_1m_only": -425.0
+        },
+        {
+          "t_min": 10,
+          "price": 4483.035,
+          "source_pnl": -2760.0,
+          "receiver_if_cut_1m_only": -425.0
+        },
+        {
+          "t_min": 15,
+          "price": 4475.975,
+          "source_pnl": -4974.0,
+          "receiver_if_cut_1m_only": -425.0
+        },
+        {
+          "t_min": 20,
+          "price": 4481.255,
+          "source_pnl": -3318.0,
+          "receiver_if_cut_1m_only": -425.0
+        }
+      ]
+    },
+    {
+      "pattern": "続落（クラッシュ後さらに下落）",
+      "pattern_id": "B_continued_drop",
+      "entry_price": 4491.84,
+      "crash_low": 4435.0,
+      "drop_usd": 56.84,
+      "source_hold_20m_jpy": -17819.0,
+      "receiver_1m_cut_jpy": -5279.0,
+      "receiver_cut_at_min": 1.0,
+      "receiver_hold_20m_jpy": -17819.0,
+      "receiver_plus_nanpin_jpy": -6220.0,
+      "hfm_1m_cut": -2979.0,
+      "hfm_hold": -10054.0,
+      "hfm_source": -10054.0,
+      "nanpin_events": [
+        {
+          "t_min": 2.0,
+          "source_lot": 0.05,
+          "action": "skip (>0.03)",
+          "pnl_if_copied": -15471.22499999983,
+          "receiver_pnl": 0.0
+        },
+        {
+          "t_min": 5.0,
+          "source_lot": 0.03,
+          "action": "copy (CD=0)",
+          "pnl_if_held": -4075.5,
+          "receiver_pnl": -940.5,
+          "cut_at_1m": true
+        }
+      ],
+      "timeline": [
+        {
+          "t_min": 0,
+          "price": 4491.84,
+          "source_pnl": 0.0,
+          "receiver_if_cut_1m_only": 0.0
+        },
+        {
+          "t_min": 1,
+          "price": 4475.0,
+          "source_pnl": -5279.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 2,
+          "price": 4464.61,
+          "source_pnl": -8537.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 3,
+          "price": 4458.0,
+          "source_pnl": -10609.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 5,
+          "price": 4448.0,
+          "source_pnl": -13744.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 10,
+          "price": 4435.0,
+          "source_pnl": -17819.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 15,
+          "price": 4435.0,
+          "source_pnl": -17819.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 20,
+          "price": 4435.0,
+          "source_pnl": -17819.0,
+          "receiver_if_cut_1m_only": -5279.0
+        }
+      ]
+    },
+    {
+      "pattern": "横這い（底値圏で揉み合い）",
+      "pattern_id": "C_sideways",
+      "entry_price": 4491.84,
+      "crash_low": 4464.61,
+      "drop_usd": 27.23,
+      "source_hold_20m_jpy": -6220.0,
+      "receiver_1m_cut_jpy": -5279.0,
+      "receiver_cut_at_min": 1.0,
+      "receiver_hold_20m_jpy": -6220.0,
+      "receiver_plus_nanpin_jpy": -4025.0,
+      "hfm_1m_cut": -2979.0,
+      "hfm_hold": -3509.0,
+      "hfm_source": -3509.0,
+      "nanpin_events": [
+        {
+          "t_min": 2.0,
+          "source_lot": 0.05,
+          "action": "skip (>0.03)",
+          "pnl_if_copied": 3861.275000000171,
+          "receiver_pnl": 0.0
+        },
+        {
+          "t_min": 5.0,
+          "source_lot": 0.03,
+          "action": "copy (CD=0)",
+          "pnl_if_held": 1254.0,
+          "receiver_pnl": 1254.0,
+          "cut_at_1m": false
+        }
+      ],
+      "timeline": [
+        {
+          "t_min": 0,
+          "price": 4491.84,
+          "source_pnl": 0.0,
+          "receiver_if_cut_1m_only": 0.0
+        },
+        {
+          "t_min": 1,
+          "price": 4475.0,
+          "source_pnl": -5279.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 2,
+          "price": 4464.61,
+          "source_pnl": -8537.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 3,
+          "price": 4470.0,
+          "source_pnl": -6847.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 5,
+          "price": 4468.0,
+          "source_pnl": -7474.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 10,
+          "price": 4470.0,
+          "source_pnl": -6847.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 15,
+          "price": 4468.0,
+          "source_pnl": -7474.0,
+          "receiver_if_cut_1m_only": -5279.0
+        },
+        {
+          "t_min": 20,
+          "price": 4472.0,
+          "source_pnl": -6220.0,
+          "receiver_if_cut_1m_only": -5279.0
+        }
+      ]
+    }
+  ],
+  "interpretation": "**1. V字回復:** 1分損切で小損確定 → その後の回復利益は**同ticketでは取れない**。元がホールドなら最終はマシ。\n\n**2. 続落:** 1分損切が**最善**。ホールドは深く拡大。0.03上限は後の0.05ナンピンを防ぐ。\n\n**3. 横這い:** 1分損切で底付近損切 → 揉み合いで元は小幅回復するが受信先は不参加。\n\n共通: **CD=0でも損切したticket#1は再コピー不可**。新ticket(0.03以下)のみ即参加。0.05はスキップ。"
+}

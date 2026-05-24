@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "generated": "2026-05-25T03:16:46",
+    "excluded_hours_broker": [
+      17,
+      18,
+      19
+    ],
+    "rules": "Handoff full: 0.03 cap + 1min cut"
+  },
+  "periods": [
+    {
+      "label": "ex-5/19 (6日)",
+      "days": 6,
+      "trades_total": 5449,
+      "trades_in_h17_19": 901,
+      "source_profit_h17_19": 229491.0,
+      "baseline_m1": {
+        "copied": 5073,
+        "skipped_cap": 376,
+        "skipped_cap_profit": 2182359.0,
+        "skipped_hours": 0,
+        "skipped_hours_profit": 0.0,
+        "time_cuts": 1579,
+        "sync_closes": 3480,
+        "net_1x": -919991.63,
+        "hfm_004": -519059.28,
+        "realized_count": 5059,
+        "hfm_with_spread": -462301.85
+      },
+      "exclude_m1": {
+        "copied": 4234,
+        "skipped_cap": 314,
+        "skipped_cap_profit": 1913182.0,
+        "skipped_hours": 901,
+        "skipped_hours_profit": 229491.0,
+        "time_cuts": 1340,
+        "sync_closes": 2883,
+        "net_1x": -793457.08,
+        "hfm_004": -447668.48,
+        "realized_count": 4223,
+        "hfm_with_spread": -390911.05
+      },
+      "baseline_linear": {
+        "copied": 5073,
+        "skipped_cap": 376,
+        "skipped_cap_profit": 2182359.0,
+        "skipped_hours": 0,
+        "skipped_hours_profit": 0.0,
+        "time_cuts": 1538,
+        "sync_closes": 3521,
+        "net_1x": 905162.45,
+        "hfm_004": 510692.65,
+        "realized_count": 5059,
+        "hfm_with_spread": 567450.08
+      },
+      "exclude_linear": {
+        "copied": 4234,
+        "skipped_cap": 314,
+        "skipped_cap_profit": 1913182.0,
+        "skipped_hours": 901,
+        "skipped_hours_profit": 229491.0,
+        "time_cuts": 1300,
+        "sync_closes": 2923,
+        "net_1x": 771964.35,
+        "hfm_004": 435542.29,
+        "realized_count": 4223,
+        "hfm_with_spread": 492299.72
+      }
+    },
+    {
+      "label": "全7日（5/19含む）",
+      "days": 7,
+      "trades_total": 6659,
+      "trades_in_h17_19": 1150,
+      "source_profit_h17_19": 279189.0,
+      "baseline_m1": {
+        "copied": 6201,
+        "skipped_cap": 458,
+        "skipped_cap_profit": -3459560.0,
+        "skipped_hours": 0,
+        "skipped_hours_profit": 0.0,
+        "time_cuts": 1917,
+        "sync_closes": 4262,
+        "net_1x": -1069676.94,
+        "hfm_004": -603511.73,
+        "realized_count": 6179,
+        "hfm_with_spread": -537294.73
+      },
+      "exclude_m1": {
+        "copied": 5123,
+        "skipped_cap": 386,
+        "skipped_cap_profit": -3765864.0,
+        "skipped_hours": 1150,
+        "skipped_hours_profit": 279189.0,
+        "time_cuts": 1604,
+        "sync_closes": 3500,
+        "net_1x": -910073.0,
+        "hfm_004": -513463.19,
+        "realized_count": 5104,
+        "hfm_with_spread": -447246.19
+      },
+      "baseline_linear": {
+        "copied": 6201,
+        "skipped_cap": 458,
+        "skipped_cap_profit": -3459560.0,
+        "skipped_hours": 0,
+        "skipped_hours_profit": 0.0,
+        "time_cuts": 1870,
+        "sync_closes": 4309,
+        "net_1x": 1107731.83,
+        "hfm_004": 624982.3,
+        "realized_count": 6179,
+        "hfm_with_spread": 691199.3
+      },
+      "exclude_linear": {
+        "copied": 5123,
+        "skipped_cap": 386,
+        "skipped_cap_profit": -3765864.0,
+        "skipped_hours": 1150,
+        "skipped_hours_profit": 279189.0,
+        "time_cuts": 1561,
+        "sync_closes": 3543,
+        "net_1x": 929983.41,
+        "hfm_004": 524696.64,
+        "realized_count": 5104,
+        "hfm_with_spread": 590913.64
+      }
+    },
+    {
+      "label": "5/19 単日",
+      "days": 1,
+      "trades_total": 1210,
+      "trades_in_h17_19": 249,
+      "source_profit_h17_19": 49698.0,
+      "baseline_m1": {
+        "copied": 1128,
+        "skipped_cap": 82,
+        "skipped_cap_profit": -5641919.0,
+        "skipped_hours": 0,
+        "skipped_hours_profit": 0.0,
+        "time_cuts": 338,
+        "sync_closes": 782,
+        "net_1x": -149685.31,
+        "hfm_004": -84452.45,
+        "realized_count": 1120,
+        "hfm_with_spread": -74992.88
+      },
+      "exclude_m1": {
+        "copied": 889,
+        "skipped_cap": 72,
+        "skipped_cap_profit": -5679046.0,
+        "skipped_hours": 249,
+        "skipped_hours_profit": 49698.0,
+        "time_cuts": 264,
+        "sync_closes": 617,
+        "net_1x": -116615.91,
+        "hfm_004": -65794.7,
+        "realized_count": 881,
+        "hfm_with_spread": -56335.13
+      },
+      "baseline_linear": {
+        "copied": 1128,
+        "skipped_cap": 82,
+        "skipped_cap_profit": -5641919.0,
+        "skipped_hours": 0,
+        "skipped_hours_profit": 0.0,
+        "time_cuts": 332,
+        "sync_closes": 788,
+        "net_1x": 202569.39,
+        "hfm_004": 114289.65,
+        "realized_count": 1120,
+        "hfm_with_spread": 123749.22
+      },
+      "exclude_linear": {
+        "copied": 889,
+        "skipped_cap": 72,
+        "skipped_cap_profit": -5679046.0,
+        "skipped_hours": 249,
+        "skipped_hours_profit": 49698.0,
+        "time_cuts": 261,
+        "sync_closes": 620,
+        "net_1x": 158019.06,
+        "hfm_004": 89154.35,
+        "realized_count": 881,
+        "hfm_with_spread": 98613.92
+      }
+    }
+  ],
+  "hourly_ex519": [
+    {
+      "hour": 1,
+      "opens": 119,
+      "source_profit": 52637.0,
+      "copy_hfm_m1": -14016.04,
+      "excluded": false
+    },
+    {
+      "hour": 2,
+      "opens": 147,
+      "source_profit": 32090.0,
+      "copy_hfm_m1": -1010.06,
+      "excluded": false
+    },
+    {
+      "hour": 3,
+      "opens": 463,
+      "source_profit": 248880.0,
+      "copy_hfm_m1": -96898.31,
+      "excluded": false
+    },
+    {
+      "hour": 4,
+      "opens": 629,
+      "source_profit": 337454.0,
+      "copy_hfm_m1": -24573.13,
+      "excluded": false
+    },
+    {
+      "hour": 5,
+      "opens": 300,
+      "source_profit": 141460.0,
+      "copy_hfm_m1": -110341.78,
+      "excluded": false
+    },
+    {
+      "hour": 6,
+      "opens": 204,
+      "source_profit": 30681.0,
+      "copy_hfm_m1": -41595.83,
+      "excluded": false
+    },
+    {
+      "hour": 7,
+      "opens": 180,
+      "source_profit": 82451.0,
+      "copy_hfm_m1": -9477.57,
+      "excluded": false
+    },
+    {
+      "hour": 8,
+      "opens": 291,
+      "source_profit": 111310.0,
+      "copy_hfm_m1": -28.71,
+      "excluded": false
+    },
+    {
+      "hour": 9,
+      "opens": 263,
+      "source_profit": 42236.0,
+      "copy_hfm_m1": -24703.76,
+      "excluded": false
+    },
+    {
+      "hour": 10,
+      "opens": 234,
+      "source_profit": 36706.0,
+      "copy_hfm_m1": -9675.35,
+      "excluded": false
+    },
+    {
+      "hour": 11,
+      "opens": 222,
+      "source_profit": 80955.0,
+      "copy_hfm_m1": -34128.04,
+      "excluded": false
+    },
+    {
+      "hour": 12,
+      "opens": 205,
+      "source_profit": 49088.0,
+      "copy_hfm_m1": -18180.37,
+      "excluded": false
+    },
+    {
+      "hour": 13,
+      "opens": 148,
+      "source_profit": 43615.0,
+      "copy_hfm_m1": -9079.37,
+      "excluded": false
+    },
+    {
+      "hour": 14,
+      "opens": 204,
+      "source_profit": 47343.0,
+      "copy_hfm_m1": -7211.66,
+      "excluded": false
+    },
+    {
+      "hour": 15,
+      "opens": 176,
+      "source_profit": 42369.0,
+      "copy_hfm_m1": 1630.07,
+      "excluded": false
+    },
+    {
+      "hour": 16,
+      "opens": 388,
+      "source_profit": 179289.0,
+      "copy_hfm_m1": -37946.14,
+      "excluded": false
+    },
+    {
+      "hour": 17,
+      "opens": 507,
+      "source_profit": 138725.0,
+      "copy_hfm_m1": -30865.09,
+      "excluded": true
+    },
+    {
+      "hour": 18,
+      "opens": 248,
+      "source_profit": 65107.0,
+      "copy_hfm_m1": -37836.01,
+      "excluded": true
+    },
+    {
+      "hour": 19,
+      "opens": 146,
+      "source_profit": 25659.0,
+      "copy_hfm_m1": -2689.69,
+      "excluded": true
+    },
+    {
+      "hour": 20,
+      "opens": 96,
+      "source_profit": 5348.0,
+      "copy_hfm_m1": -2204.56,
+      "excluded": false
+    },
+    {
+      "hour": 21,
+      "opens": 110,
+      "source_profit": 20287.0,
+      "copy_hfm_m1": 1850.17,
+      "excluded": false
+    },
+    {
+      "hour": 22,
+      "opens": 120,
+      "source_profit": -8217.0,
+      "copy_hfm_m1": -9903.22,
+      "excluded": false
+    },
+    {
+      "hour": 23,
+      "opens": 49,
+      "source_profit": 44510.0,
+      "copy_hfm_m1": -174.82,
+      "excluded": false
+    }
+  ],
+  "surrogate_1y": {
+    "baseline_m1_total": -950252.0,
+    "exclude_m1_total": -868076.29,
+    "baseline_m1_avg": -3697.48,
+    "exclude_m1_avg": -3377.73,
+    "baseline_win_rate": 0.447,
+    "exclude_win_rate": 0.455,
+    "baseline_worst": -131121.84,
+    "exclude_worst": -124900.07,
+    "templates_kept": 5509,
+    "templates_total": 6659
+  },
+  "interpretation": "- **ex-5/19 M1 Handoff**: 通常 **-519,059** → 17-19除外 **-447,668** （差 +71,391）。\n- 17-19開始 901件（元損益 229,491）をスキップ。\n- **全7日**: 通常 -603,512 → 除外 -513,463。\n- **5/19単日**: 通常 -84,452 → 除外 -65,795 （16時台暴落は残る、17時以降の取引のみ除外）。\n- **1年サロゲート M1**: 通常 -950,252 → 除外 -868,076 （日平均 -3,378）。\n- 17-19は急騰急落が多い時間帯だが、999.htmでは**コピー元のプラス取引も集中**している。"
+}

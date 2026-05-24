@@ -1,0 +1,9 @@
+# Large market data (keep README, ignore CSV/ZIP)
+Data/XAUUSD/yahoo/*.csv
+Data/XAUUSD/dukascopy/chunks/*.csv
+Data/XAUUSD/dukascopy/XAUUSD_M1_merged.csv
+Data/XAUUSD/mt4/*
+Data/XAUUSD/histdata/*
+!Data/XAUUSD/**/README.md
+!Data/XAUUSD/**/meta.json
+!Data/XAUUSD/**/.gitkeep

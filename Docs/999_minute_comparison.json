@@ -1,0 +1,1631 @@
+{
+  "meta": {
+    "source": "999.htm",
+    "exclude": "2026-05-19",
+    "trades": 5449,
+    "baseline_net": 1849983.0,
+    "max_minutes": 60
+  },
+  "best_cut_minute": 1,
+  "best_cut_net": 4183349.96,
+  "best_cut_delta": 2333366.96,
+  "by_minute": [
+    {
+      "minute": 1,
+      "actual_count": 730,
+      "actual_net": 468188.0,
+      "actual_win_rate": 76.2,
+      "sim_net": 4183349.96,
+      "sim_delta": 2333366.96,
+      "sim_triggered": 1667,
+      "sim_cut_losers": 1667,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 2,
+      "actual_count": 489,
+      "actual_net": 765597.0,
+      "actual_win_rate": 68.1,
+      "sim_net": 3821001.64,
+      "sim_delta": 1971018.64,
+      "sim_triggered": 1494,
+      "sim_cut_losers": 1494,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 3,
+      "actual_count": 358,
+      "actual_net": 278161.0,
+      "actual_win_rate": 57.8,
+      "sim_net": 3559583.99,
+      "sim_delta": 1709600.99,
+      "sim_triggered": 1337,
+      "sim_cut_losers": 1337,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 4,
+      "actual_count": 267,
+      "actual_net": 138489.0,
+      "actual_win_rate": 54.3,
+      "sim_net": 3341112.19,
+      "sim_delta": 1491129.19,
+      "sim_triggered": 1188,
+      "sim_cut_losers": 1188,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 5,
+      "actual_count": 204,
+      "actual_net": 34649.0,
+      "actual_win_rate": 54.9,
+      "sim_net": 3156328.45,
+      "sim_delta": 1306345.45,
+      "sim_triggered": 1065,
+      "sim_cut_losers": 1065,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 6,
+      "actual_count": 172,
+      "actual_net": -31545.0,
+      "actual_win_rate": 41.3,
+      "sim_net": 2989956.35,
+      "sim_delta": 1139973.35,
+      "sim_triggered": 975,
+      "sim_cut_losers": 975,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 7,
+      "actual_count": 133,
+      "actual_net": 53970.0,
+      "actual_win_rate": 41.4,
+      "sim_net": 2850776.73,
+      "sim_delta": 1000793.73,
+      "sim_triggered": 874,
+      "sim_cut_losers": 874,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 8,
+      "actual_count": 110,
+      "actual_net": -109146.0,
+      "actual_win_rate": 28.2,
+      "sim_net": 2731614.34,
+      "sim_delta": 881631.34,
+      "sim_triggered": 791,
+      "sim_cut_losers": 791,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 9,
+      "actual_count": 91,
+      "actual_net": 10869.0,
+      "actual_win_rate": 45.1,
+      "sim_net": 2624561.81,
+      "sim_delta": 774578.81,
+      "sim_triggered": 717,
+      "sim_cut_losers": 717,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 10,
+      "actual_count": 86,
+      "actual_net": -68593.0,
+      "actual_win_rate": 40.7,
+      "sim_net": 2533227.8,
+      "sim_delta": 683244.8,
+      "sim_triggered": 668,
+      "sim_cut_losers": 668,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 11,
+      "actual_count": 69,
+      "actual_net": -91067.0,
+      "actual_win_rate": 36.2,
+      "sim_net": 2454057.11,
+      "sim_delta": 604074.11,
+      "sim_triggered": 618,
+      "sim_cut_losers": 618,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 12,
+      "actual_count": 60,
+      "actual_net": -56555.0,
+      "actual_win_rate": 31.7,
+      "sim_net": 2386186.31,
+      "sim_delta": 536203.31,
+      "sim_triggered": 574,
+      "sim_cut_losers": 574,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 13,
+      "actual_count": 70,
+      "actual_net": -154304.0,
+      "actual_win_rate": 18.6,
+      "sim_net": 2326537.41,
+      "sim_delta": 476554.41,
+      "sim_triggered": 531,
+      "sim_cut_losers": 531,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 14,
+      "actual_count": 50,
+      "actual_net": -45999.0,
+      "actual_win_rate": 30.0,
+      "sim_net": 2276917.75,
+      "sim_delta": 426934.75,
+      "sim_triggered": 476,
+      "sim_cut_losers": 476,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 15,
+      "actual_count": 44,
+      "actual_net": -36639.0,
+      "actual_win_rate": 27.3,
+      "sim_net": 2236657.36,
+      "sim_delta": 386674.36,
+      "sim_triggered": 441,
+      "sim_cut_losers": 441,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 16,
+      "actual_count": 21,
+      "actual_net": -18963.0,
+      "actual_win_rate": 23.8,
+      "sim_net": 2199940.16,
+      "sim_delta": 349957.16,
+      "sim_triggered": 410,
+      "sim_cut_losers": 410,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 17,
+      "actual_count": 43,
+      "actual_net": -26658.0,
+      "actual_win_rate": 37.2,
+      "sim_net": 2165932.57,
+      "sim_delta": 315949.57,
+      "sim_triggered": 394,
+      "sim_cut_losers": 394,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 18,
+      "actual_count": 28,
+      "actual_net": -33620.0,
+      "actual_win_rate": 32.1,
+      "sim_net": 2134066.09,
+      "sim_delta": 284083.09,
+      "sim_triggered": 367,
+      "sim_cut_losers": 367,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 19,
+      "actual_count": 43,
+      "actual_net": -140051.0,
+      "actual_win_rate": 23.3,
+      "sim_net": 2104053.06,
+      "sim_delta": 254070.06,
+      "sim_triggered": 348,
+      "sim_cut_losers": 348,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 20,
+      "actual_count": 30,
+      "actual_net": -41763.0,
+      "actual_win_rate": 16.7,
+      "sim_net": 2079925.65,
+      "sim_delta": 229942.65,
+      "sim_triggered": 313,
+      "sim_cut_losers": 313,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 21,
+      "actual_count": 17,
+      "actual_net": -30954.0,
+      "actual_win_rate": 17.6,
+      "sim_net": 2059927.16,
+      "sim_delta": 209944.16,
+      "sim_triggered": 290,
+      "sim_cut_losers": 290,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 22,
+      "actual_count": 17,
+      "actual_net": -23042.0,
+      "actual_win_rate": 17.6,
+      "sim_net": 2042242.94,
+      "sim_delta": 192259.94,
+      "sim_triggered": 276,
+      "sim_cut_losers": 276,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 23,
+      "actual_count": 26,
+      "actual_net": -33740.0,
+      "actual_win_rate": 15.4,
+      "sim_net": 2025796.08,
+      "sim_delta": 175813.08,
+      "sim_triggered": 261,
+      "sim_cut_losers": 261,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 24,
+      "actual_count": 25,
+      "actual_net": -32941.0,
+      "actual_win_rate": 44.0,
+      "sim_net": 2010645.06,
+      "sim_delta": 160662.06,
+      "sim_triggered": 240,
+      "sim_cut_losers": 240,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 25,
+      "actual_count": 18,
+      "actual_net": -21631.0,
+      "actual_win_rate": 11.1,
+      "sim_net": 1997454.02,
+      "sim_delta": 147471.02,
+      "sim_triggered": 226,
+      "sim_cut_losers": 226,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 26,
+      "actual_count": 21,
+      "actual_net": -39788.0,
+      "actual_win_rate": 14.3,
+      "sim_net": 1985217.89,
+      "sim_delta": 135234.89,
+      "sim_triggered": 210,
+      "sim_cut_losers": 210,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 27,
+      "actual_count": 21,
+      "actual_net": -21703.0,
+      "actual_win_rate": 23.8,
+      "sim_net": 1974373.8,
+      "sim_delta": 124390.8,
+      "sim_triggered": 191,
+      "sim_cut_losers": 191,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 28,
+      "actual_count": 10,
+      "actual_net": -27961.0,
+      "actual_win_rate": 10.0,
+      "sim_net": 1965362.76,
+      "sim_delta": 115379.76,
+      "sim_triggered": 176,
+      "sim_cut_losers": 176,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 29,
+      "actual_count": 20,
+      "actual_net": -23921.0,
+      "actual_win_rate": 5.0,
+      "sim_net": 1957533.67,
+      "sim_delta": 107550.67,
+      "sim_triggered": 167,
+      "sim_cut_losers": 167,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 30,
+      "actual_count": 12,
+      "actual_net": -10218.0,
+      "actual_win_rate": 25.0,
+      "sim_net": 1950393.7,
+      "sim_delta": 100410.7,
+      "sim_triggered": 148,
+      "sim_cut_losers": 148,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 31,
+      "actual_count": 9,
+      "actual_net": -12176.0,
+      "actual_win_rate": 11.1,
+      "sim_net": 1944018.87,
+      "sim_delta": 94035.87,
+      "sim_triggered": 138,
+      "sim_cut_losers": 138,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 32,
+      "actual_count": 5,
+      "actual_net": -6526.0,
+      "actual_win_rate": 20.0,
+      "sim_net": 1937977.99,
+      "sim_delta": 87994.99,
+      "sim_triggered": 131,
+      "sim_cut_losers": 131,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 33,
+      "actual_count": 12,
+      "actual_net": -25513.0,
+      "actual_win_rate": 8.3,
+      "sim_net": 1932293.99,
+      "sim_delta": 82310.99,
+      "sim_triggered": 127,
+      "sim_cut_losers": 127,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 34,
+      "actual_count": 9,
+      "actual_net": -20560.0,
+      "actual_win_rate": 11.1,
+      "sim_net": 1926971.96,
+      "sim_delta": 76988.96,
+      "sim_triggered": 116,
+      "sim_cut_losers": 116,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 35,
+      "actual_count": 9,
+      "actual_net": -3706.0,
+      "actual_win_rate": 22.2,
+      "sim_net": 1922592.9,
+      "sim_delta": 72609.9,
+      "sim_triggered": 108,
+      "sim_cut_losers": 108,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 36,
+      "actual_count": 5,
+      "actual_net": -6664.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1918408.01,
+      "sim_delta": 68425.01,
+      "sim_triggered": 101,
+      "sim_cut_losers": 101,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 37,
+      "actual_count": 11,
+      "actual_net": -15735.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1914522.98,
+      "sim_delta": 64539.98,
+      "sim_triggered": 96,
+      "sim_cut_losers": 96,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 38,
+      "actual_count": 2,
+      "actual_net": -2262.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1910820.69,
+      "sim_delta": 60837.69,
+      "sim_triggered": 85,
+      "sim_cut_losers": 85,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 39,
+      "actual_count": 7,
+      "actual_net": -21854.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1907444.99,
+      "sim_delta": 57461.99,
+      "sim_triggered": 83,
+      "sim_cut_losers": 83,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 40,
+      "actual_count": 4,
+      "actual_net": -8840.0,
+      "actual_win_rate": 25.0,
+      "sim_net": 1904415.86,
+      "sim_delta": 54432.86,
+      "sim_triggered": 76,
+      "sim_cut_losers": 76,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 41,
+      "actual_count": 4,
+      "actual_net": -7306.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1901812.15,
+      "sim_delta": 51829.15,
+      "sim_triggered": 73,
+      "sim_cut_losers": 73,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 42,
+      "actual_count": 4,
+      "actual_net": -8225.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1899400.7,
+      "sim_delta": 49417.7,
+      "sim_triggered": 69,
+      "sim_cut_losers": 69,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 43,
+      "actual_count": 2,
+      "actual_net": -11647.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1897183.09,
+      "sim_delta": 47200.09,
+      "sim_triggered": 65,
+      "sim_cut_losers": 65,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 44,
+      "actual_count": 5,
+      "actual_net": -7567.0,
+      "actual_win_rate": 20.0,
+      "sim_net": 1895268.44,
+      "sim_delta": 45285.44,
+      "sim_triggered": 63,
+      "sim_cut_losers": 63,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 45,
+      "actual_count": 4,
+      "actual_net": -7787.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1893513.92,
+      "sim_delta": 43530.92,
+      "sim_triggered": 59,
+      "sim_cut_losers": 59,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 46,
+      "actual_count": 5,
+      "actual_net": -12959.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1891932.12,
+      "sim_delta": 41949.12,
+      "sim_triggered": 55,
+      "sim_cut_losers": 55,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 47,
+      "actual_count": 2,
+      "actual_net": 14891.0,
+      "actual_win_rate": 50.0,
+      "sim_net": 1890563.24,
+      "sim_delta": 40580.24,
+      "sim_triggered": 50,
+      "sim_cut_losers": 50,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 48,
+      "actual_count": 1,
+      "actual_net": -578.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1889376.42,
+      "sim_delta": 39393.42,
+      "sim_triggered": 49,
+      "sim_cut_losers": 49,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 49,
+      "actual_count": 1,
+      "actual_net": -2400.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1888217.09,
+      "sim_delta": 38234.09,
+      "sim_triggered": 48,
+      "sim_cut_losers": 48,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 50,
+      "actual_count": 2,
+      "actual_net": -2056.0,
+      "actual_win_rate": 50.0,
+      "sim_net": 1887068.2,
+      "sim_delta": 37085.2,
+      "sim_triggered": 47,
+      "sim_cut_losers": 47,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 51,
+      "actual_count": 1,
+      "actual_net": -856.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1885980.27,
+      "sim_delta": 35997.27,
+      "sim_triggered": 46,
+      "sim_cut_losers": 46,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 52,
+      "actual_count": 0,
+      "actual_net": 0,
+      "actual_win_rate": 0,
+      "sim_net": 1884928.26,
+      "sim_delta": 34945.26,
+      "sim_triggered": 45,
+      "sim_cut_losers": 45,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 53,
+      "actual_count": 2,
+      "actual_net": -5883.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1883886.21,
+      "sim_delta": 33903.21,
+      "sim_triggered": 45,
+      "sim_cut_losers": 45,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 54,
+      "actual_count": 3,
+      "actual_net": -4359.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1882908.91,
+      "sim_delta": 32925.91,
+      "sim_triggered": 43,
+      "sim_cut_losers": 43,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 55,
+      "actual_count": 0,
+      "actual_net": 0,
+      "actual_win_rate": 0,
+      "sim_net": 1882025.25,
+      "sim_delta": 32042.25,
+      "sim_triggered": 40,
+      "sim_cut_losers": 40,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 56,
+      "actual_count": 2,
+      "actual_net": -9688.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1881173.48,
+      "sim_delta": 31190.48,
+      "sim_triggered": 40,
+      "sim_cut_losers": 40,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 57,
+      "actual_count": 0,
+      "actual_net": 0,
+      "actual_win_rate": 0,
+      "sim_net": 1880396.02,
+      "sim_delta": 30413.02,
+      "sim_triggered": 38,
+      "sim_cut_losers": 38,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 58,
+      "actual_count": 1,
+      "actual_net": -1306.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1879715.51,
+      "sim_delta": 29732.51,
+      "sim_triggered": 38,
+      "sim_cut_losers": 38,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 59,
+      "actual_count": 1,
+      "actual_net": -3022.0,
+      "actual_win_rate": 0.0,
+      "sim_net": 1879042.8,
+      "sim_delta": 29059.8,
+      "sim_triggered": 37,
+      "sim_cut_losers": 37,
+      "sim_cut_winners": 0
+    },
+    {
+      "minute": 60,
+      "actual_count": 3,
+      "actual_net": -902.0,
+      "actual_win_rate": 66.7,
+      "sim_net": 1878431.44,
+      "sim_delta": 28448.44,
+      "sim_triggered": 36,
+      "sim_cut_losers": 36,
+      "sim_cut_winners": 0
+    }
+  ],
+  "actual_by_hold_minute": [
+    {
+      "hold_min": 0,
+      "count": 2009,
+      "net": 1470283.0,
+      "win_rate": 94.6,
+      "avg": 732.0
+    },
+    {
+      "hold_min": 1,
+      "count": 730,
+      "net": 468188.0,
+      "win_rate": 76.2,
+      "avg": 641.0
+    },
+    {
+      "hold_min": 2,
+      "count": 489,
+      "net": 765597.0,
+      "win_rate": 68.1,
+      "avg": 1566.0
+    },
+    {
+      "hold_min": 3,
+      "count": 358,
+      "net": 278161.0,
+      "win_rate": 57.8,
+      "avg": 777.0
+    },
+    {
+      "hold_min": 4,
+      "count": 267,
+      "net": 138489.0,
+      "win_rate": 54.3,
+      "avg": 519.0
+    },
+    {
+      "hold_min": 5,
+      "count": 204,
+      "net": 34649.0,
+      "win_rate": 54.9,
+      "avg": 170.0
+    },
+    {
+      "hold_min": 6,
+      "count": 172,
+      "net": -31545.0,
+      "win_rate": 41.3,
+      "avg": -183.0
+    },
+    {
+      "hold_min": 7,
+      "count": 133,
+      "net": 53970.0,
+      "win_rate": 41.4,
+      "avg": 406.0
+    },
+    {
+      "hold_min": 8,
+      "count": 110,
+      "net": -109146.0,
+      "win_rate": 28.2,
+      "avg": -992.0
+    },
+    {
+      "hold_min": 9,
+      "count": 91,
+      "net": 10869.0,
+      "win_rate": 45.1,
+      "avg": 119.0
+    },
+    {
+      "hold_min": 10,
+      "count": 86,
+      "net": -68593.0,
+      "win_rate": 40.7,
+      "avg": -798.0
+    },
+    {
+      "hold_min": 11,
+      "count": 69,
+      "net": -91067.0,
+      "win_rate": 36.2,
+      "avg": -1320.0
+    },
+    {
+      "hold_min": 12,
+      "count": 60,
+      "net": -56555.0,
+      "win_rate": 31.7,
+      "avg": -943.0
+    },
+    {
+      "hold_min": 13,
+      "count": 70,
+      "net": -154304.0,
+      "win_rate": 18.6,
+      "avg": -2204.0
+    },
+    {
+      "hold_min": 14,
+      "count": 50,
+      "net": -45999.0,
+      "win_rate": 30.0,
+      "avg": -920.0
+    },
+    {
+      "hold_min": 15,
+      "count": 44,
+      "net": -36639.0,
+      "win_rate": 27.3,
+      "avg": -833.0
+    },
+    {
+      "hold_min": 16,
+      "count": 21,
+      "net": -18963.0,
+      "win_rate": 23.8,
+      "avg": -903.0
+    },
+    {
+      "hold_min": 17,
+      "count": 43,
+      "net": -26658.0,
+      "win_rate": 37.2,
+      "avg": -620.0
+    },
+    {
+      "hold_min": 18,
+      "count": 28,
+      "net": -33620.0,
+      "win_rate": 32.1,
+      "avg": -1201.0
+    },
+    {
+      "hold_min": 19,
+      "count": 43,
+      "net": -140051.0,
+      "win_rate": 23.3,
+      "avg": -3257.0
+    },
+    {
+      "hold_min": 20,
+      "count": 30,
+      "net": -41763.0,
+      "win_rate": 16.7,
+      "avg": -1392.0
+    },
+    {
+      "hold_min": 21,
+      "count": 17,
+      "net": -30954.0,
+      "win_rate": 17.6,
+      "avg": -1821.0
+    },
+    {
+      "hold_min": 22,
+      "count": 17,
+      "net": -23042.0,
+      "win_rate": 17.6,
+      "avg": -1355.0
+    },
+    {
+      "hold_min": 23,
+      "count": 26,
+      "net": -33740.0,
+      "win_rate": 15.4,
+      "avg": -1298.0
+    },
+    {
+      "hold_min": 24,
+      "count": 25,
+      "net": -32941.0,
+      "win_rate": 44.0,
+      "avg": -1318.0
+    },
+    {
+      "hold_min": 25,
+      "count": 18,
+      "net": -21631.0,
+      "win_rate": 11.1,
+      "avg": -1202.0
+    },
+    {
+      "hold_min": 26,
+      "count": 21,
+      "net": -39788.0,
+      "win_rate": 14.3,
+      "avg": -1895.0
+    },
+    {
+      "hold_min": 27,
+      "count": 21,
+      "net": -21703.0,
+      "win_rate": 23.8,
+      "avg": -1033.0
+    },
+    {
+      "hold_min": 28,
+      "count": 10,
+      "net": -27961.0,
+      "win_rate": 10.0,
+      "avg": -2796.0
+    },
+    {
+      "hold_min": 29,
+      "count": 20,
+      "net": -23921.0,
+      "win_rate": 5.0,
+      "avg": -1196.0
+    },
+    {
+      "hold_min": 30,
+      "count": 12,
+      "net": -10218.0,
+      "win_rate": 25.0,
+      "avg": -852.0
+    },
+    {
+      "hold_min": 31,
+      "count": 9,
+      "net": -12176.0,
+      "win_rate": 11.1,
+      "avg": -1353.0
+    },
+    {
+      "hold_min": 32,
+      "count": 5,
+      "net": -6526.0,
+      "win_rate": 20.0,
+      "avg": -1305.0
+    },
+    {
+      "hold_min": 33,
+      "count": 12,
+      "net": -25513.0,
+      "win_rate": 8.3,
+      "avg": -2126.0
+    },
+    {
+      "hold_min": 34,
+      "count": 9,
+      "net": -20560.0,
+      "win_rate": 11.1,
+      "avg": -2284.0
+    },
+    {
+      "hold_min": 35,
+      "count": 9,
+      "net": -3706.0,
+      "win_rate": 22.2,
+      "avg": -412.0
+    },
+    {
+      "hold_min": 36,
+      "count": 5,
+      "net": -6664.0,
+      "win_rate": 0.0,
+      "avg": -1333.0
+    },
+    {
+      "hold_min": 37,
+      "count": 11,
+      "net": -15735.0,
+      "win_rate": 0.0,
+      "avg": -1430.0
+    },
+    {
+      "hold_min": 38,
+      "count": 2,
+      "net": -2262.0,
+      "win_rate": 0.0,
+      "avg": -1131.0
+    },
+    {
+      "hold_min": 39,
+      "count": 7,
+      "net": -21854.0,
+      "win_rate": 0.0,
+      "avg": -3122.0
+    },
+    {
+      "hold_min": 40,
+      "count": 4,
+      "net": -8840.0,
+      "win_rate": 25.0,
+      "avg": -2210.0
+    },
+    {
+      "hold_min": 41,
+      "count": 4,
+      "net": -7306.0,
+      "win_rate": 0.0,
+      "avg": -1826.0
+    },
+    {
+      "hold_min": 42,
+      "count": 4,
+      "net": -8225.0,
+      "win_rate": 0.0,
+      "avg": -2056.0
+    },
+    {
+      "hold_min": 43,
+      "count": 2,
+      "net": -11647.0,
+      "win_rate": 0.0,
+      "avg": -5824.0
+    },
+    {
+      "hold_min": 44,
+      "count": 5,
+      "net": -7567.0,
+      "win_rate": 20.0,
+      "avg": -1513.0
+    },
+    {
+      "hold_min": 45,
+      "count": 4,
+      "net": -7787.0,
+      "win_rate": 0.0,
+      "avg": -1947.0
+    },
+    {
+      "hold_min": 46,
+      "count": 5,
+      "net": -12959.0,
+      "win_rate": 0.0,
+      "avg": -2592.0
+    },
+    {
+      "hold_min": 47,
+      "count": 2,
+      "net": 14891.0,
+      "win_rate": 50.0,
+      "avg": 7446.0
+    },
+    {
+      "hold_min": 48,
+      "count": 1,
+      "net": -578.0,
+      "win_rate": 0.0,
+      "avg": -578.0
+    },
+    {
+      "hold_min": 49,
+      "count": 1,
+      "net": -2400.0,
+      "win_rate": 0.0,
+      "avg": -2400.0
+    },
+    {
+      "hold_min": 50,
+      "count": 2,
+      "net": -2056.0,
+      "win_rate": 50.0,
+      "avg": -1028.0
+    },
+    {
+      "hold_min": 51,
+      "count": 1,
+      "net": -856.0,
+      "win_rate": 0.0,
+      "avg": -856.0
+    },
+    {
+      "hold_min": 53,
+      "count": 2,
+      "net": -5883.0,
+      "win_rate": 0.0,
+      "avg": -2942.0
+    },
+    {
+      "hold_min": 54,
+      "count": 3,
+      "net": -4359.0,
+      "win_rate": 0.0,
+      "avg": -1453.0
+    },
+    {
+      "hold_min": 56,
+      "count": 2,
+      "net": -9688.0,
+      "win_rate": 0.0,
+      "avg": -4844.0
+    },
+    {
+      "hold_min": 58,
+      "count": 1,
+      "net": -1306.0,
+      "win_rate": 0.0,
+      "avg": -1306.0
+    },
+    {
+      "hold_min": 59,
+      "count": 1,
+      "net": -3022.0,
+      "win_rate": 0.0,
+      "avg": -3022.0
+    },
+    {
+      "hold_min": 60,
+      "count": 3,
+      "net": -902.0,
+      "win_rate": 66.7,
+      "avg": -301.0
+    },
+    {
+      "hold_min": "61+",
+      "count": 39,
+      "net": -53935.0,
+      "win_rate": 10.3,
+      "avg": -1383.0
+    }
+  ],
+  "sim_by_cut_minute": [
+    {
+      "hold_min": 1,
+      "net": 4183349.96,
+      "delta": 2333366.96,
+      "cut_losers": 1667,
+      "cut_winners": 0,
+      "kept": 3782,
+      "triggered": 1667
+    },
+    {
+      "hold_min": 2,
+      "net": 3821001.64,
+      "delta": 1971018.64,
+      "cut_losers": 1494,
+      "cut_winners": 0,
+      "kept": 3955,
+      "triggered": 1494
+    },
+    {
+      "hold_min": 3,
+      "net": 3559583.99,
+      "delta": 1709600.99,
+      "cut_losers": 1337,
+      "cut_winners": 0,
+      "kept": 4112,
+      "triggered": 1337
+    },
+    {
+      "hold_min": 4,
+      "net": 3341112.19,
+      "delta": 1491129.19,
+      "cut_losers": 1188,
+      "cut_winners": 0,
+      "kept": 4261,
+      "triggered": 1188
+    },
+    {
+      "hold_min": 5,
+      "net": 3156328.45,
+      "delta": 1306345.45,
+      "cut_losers": 1065,
+      "cut_winners": 0,
+      "kept": 4384,
+      "triggered": 1065
+    },
+    {
+      "hold_min": 6,
+      "net": 2989956.35,
+      "delta": 1139973.35,
+      "cut_losers": 975,
+      "cut_winners": 0,
+      "kept": 4474,
+      "triggered": 975
+    },
+    {
+      "hold_min": 7,
+      "net": 2850776.73,
+      "delta": 1000793.73,
+      "cut_losers": 874,
+      "cut_winners": 0,
+      "kept": 4575,
+      "triggered": 874
+    },
+    {
+      "hold_min": 8,
+      "net": 2731614.34,
+      "delta": 881631.34,
+      "cut_losers": 791,
+      "cut_winners": 0,
+      "kept": 4658,
+      "triggered": 791
+    },
+    {
+      "hold_min": 9,
+      "net": 2624561.81,
+      "delta": 774578.81,
+      "cut_losers": 717,
+      "cut_winners": 0,
+      "kept": 4732,
+      "triggered": 717
+    },
+    {
+      "hold_min": 10,
+      "net": 2533227.8,
+      "delta": 683244.8,
+      "cut_losers": 668,
+      "cut_winners": 0,
+      "kept": 4781,
+      "triggered": 668
+    },
+    {
+      "hold_min": 11,
+      "net": 2454057.11,
+      "delta": 604074.11,
+      "cut_losers": 618,
+      "cut_winners": 0,
+      "kept": 4831,
+      "triggered": 618
+    },
+    {
+      "hold_min": 12,
+      "net": 2386186.31,
+      "delta": 536203.31,
+      "cut_losers": 574,
+      "cut_winners": 0,
+      "kept": 4875,
+      "triggered": 574
+    },
+    {
+      "hold_min": 13,
+      "net": 2326537.41,
+      "delta": 476554.41,
+      "cut_losers": 531,
+      "cut_winners": 0,
+      "kept": 4918,
+      "triggered": 531
+    },
+    {
+      "hold_min": 14,
+      "net": 2276917.75,
+      "delta": 426934.75,
+      "cut_losers": 476,
+      "cut_winners": 0,
+      "kept": 4973,
+      "triggered": 476
+    },
+    {
+      "hold_min": 15,
+      "net": 2236657.36,
+      "delta": 386674.36,
+      "cut_losers": 441,
+      "cut_winners": 0,
+      "kept": 5008,
+      "triggered": 441
+    },
+    {
+      "hold_min": 16,
+      "net": 2199940.16,
+      "delta": 349957.16,
+      "cut_losers": 410,
+      "cut_winners": 0,
+      "kept": 5039,
+      "triggered": 410
+    },
+    {
+      "hold_min": 17,
+      "net": 2165932.57,
+      "delta": 315949.57,
+      "cut_losers": 394,
+      "cut_winners": 0,
+      "kept": 5055,
+      "triggered": 394
+    },
+    {
+      "hold_min": 18,
+      "net": 2134066.09,
+      "delta": 284083.09,
+      "cut_losers": 367,
+      "cut_winners": 0,
+      "kept": 5082,
+      "triggered": 367
+    },
+    {
+      "hold_min": 19,
+      "net": 2104053.06,
+      "delta": 254070.06,
+      "cut_losers": 348,
+      "cut_winners": 0,
+      "kept": 5101,
+      "triggered": 348
+    },
+    {
+      "hold_min": 20,
+      "net": 2079925.65,
+      "delta": 229942.65,
+      "cut_losers": 313,
+      "cut_winners": 0,
+      "kept": 5136,
+      "triggered": 313
+    },
+    {
+      "hold_min": 21,
+      "net": 2059927.16,
+      "delta": 209944.16,
+      "cut_losers": 290,
+      "cut_winners": 0,
+      "kept": 5159,
+      "triggered": 290
+    },
+    {
+      "hold_min": 22,
+      "net": 2042242.94,
+      "delta": 192259.94,
+      "cut_losers": 276,
+      "cut_winners": 0,
+      "kept": 5173,
+      "triggered": 276
+    },
+    {
+      "hold_min": 23,
+      "net": 2025796.08,
+      "delta": 175813.08,
+      "cut_losers": 261,
+      "cut_winners": 0,
+      "kept": 5188,
+      "triggered": 261
+    },
+    {
+      "hold_min": 24,
+      "net": 2010645.06,
+      "delta": 160662.06,
+      "cut_losers": 240,
+      "cut_winners": 0,
+      "kept": 5209,
+      "triggered": 240
+    },
+    {
+      "hold_min": 25,
+      "net": 1997454.02,
+      "delta": 147471.02,
+      "cut_losers": 226,
+      "cut_winners": 0,
+      "kept": 5223,
+      "triggered": 226
+    },
+    {
+      "hold_min": 26,
+      "net": 1985217.89,
+      "delta": 135234.89,
+      "cut_losers": 210,
+      "cut_winners": 0,
+      "kept": 5239,
+      "triggered": 210
+    },
+    {
+      "hold_min": 27,
+      "net": 1974373.8,
+      "delta": 124390.8,
+      "cut_losers": 191,
+      "cut_winners": 0,
+      "kept": 5258,
+      "triggered": 191
+    },
+    {
+      "hold_min": 28,
+      "net": 1965362.76,
+      "delta": 115379.76,
+      "cut_losers": 176,
+      "cut_winners": 0,
+      "kept": 5273,
+      "triggered": 176
+    },
+    {
+      "hold_min": 29,
+      "net": 1957533.67,
+      "delta": 107550.67,
+      "cut_losers": 167,
+      "cut_winners": 0,
+      "kept": 5282,
+      "triggered": 167
+    },
+    {
+      "hold_min": 30,
+      "net": 1950393.7,
+      "delta": 100410.7,
+      "cut_losers": 148,
+      "cut_winners": 0,
+      "kept": 5301,
+      "triggered": 148
+    },
+    {
+      "hold_min": 31,
+      "net": 1944018.87,
+      "delta": 94035.87,
+      "cut_losers": 138,
+      "cut_winners": 0,
+      "kept": 5311,
+      "triggered": 138
+    },
+    {
+      "hold_min": 32,
+      "net": 1937977.99,
+      "delta": 87994.99,
+      "cut_losers": 131,
+      "cut_winners": 0,
+      "kept": 5318,
+      "triggered": 131
+    },
+    {
+      "hold_min": 33,
+      "net": 1932293.99,
+      "delta": 82310.99,
+      "cut_losers": 127,
+      "cut_winners": 0,
+      "kept": 5322,
+      "triggered": 127
+    },
+    {
+      "hold_min": 34,
+      "net": 1926971.96,
+      "delta": 76988.96,
+      "cut_losers": 116,
+      "cut_winners": 0,
+      "kept": 5333,
+      "triggered": 116
+    },
+    {
+      "hold_min": 35,
+      "net": 1922592.9,
+      "delta": 72609.9,
+      "cut_losers": 108,
+      "cut_winners": 0,
+      "kept": 5341,
+      "triggered": 108
+    },
+    {
+      "hold_min": 36,
+      "net": 1918408.01,
+      "delta": 68425.01,
+      "cut_losers": 101,
+      "cut_winners": 0,
+      "kept": 5348,
+      "triggered": 101
+    },
+    {
+      "hold_min": 37,
+      "net": 1914522.98,
+      "delta": 64539.98,
+      "cut_losers": 96,
+      "cut_winners": 0,
+      "kept": 5353,
+      "triggered": 96
+    },
+    {
+      "hold_min": 38,
+      "net": 1910820.69,
+      "delta": 60837.69,
+      "cut_losers": 85,
+      "cut_winners": 0,
+      "kept": 5364,
+      "triggered": 85
+    },
+    {
+      "hold_min": 39,
+      "net": 1907444.99,
+      "delta": 57461.99,
+      "cut_losers": 83,
+      "cut_winners": 0,
+      "kept": 5366,
+      "triggered": 83
+    },
+    {
+      "hold_min": 40,
+      "net": 1904415.86,
+      "delta": 54432.86,
+      "cut_losers": 76,
+      "cut_winners": 0,
+      "kept": 5373,
+      "triggered": 76
+    },
+    {
+      "hold_min": 41,
+      "net": 1901812.15,
+      "delta": 51829.15,
+      "cut_losers": 73,
+      "cut_winners": 0,
+      "kept": 5376,
+      "triggered": 73
+    },
+    {
+      "hold_min": 42,
+      "net": 1899400.7,
+      "delta": 49417.7,
+      "cut_losers": 69,
+      "cut_winners": 0,
+      "kept": 5380,
+      "triggered": 69
+    },
+    {
+      "hold_min": 43,
+      "net": 1897183.09,
+      "delta": 47200.09,
+      "cut_losers": 65,
+      "cut_winners": 0,
+      "kept": 5384,
+      "triggered": 65
+    },
+    {
+      "hold_min": 44,
+      "net": 1895268.44,
+      "delta": 45285.44,
+      "cut_losers": 63,
+      "cut_winners": 0,
+      "kept": 5386,
+      "triggered": 63
+    },
+    {
+      "hold_min": 45,
+      "net": 1893513.92,
+      "delta": 43530.92,
+      "cut_losers": 59,
+      "cut_winners": 0,
+      "kept": 5390,
+      "triggered": 59
+    },
+    {
+      "hold_min": 46,
+      "net": 1891932.12,
+      "delta": 41949.12,
+      "cut_losers": 55,
+      "cut_winners": 0,
+      "kept": 5394,
+      "triggered": 55
+    },
+    {
+      "hold_min": 47,
+      "net": 1890563.24,
+      "delta": 40580.24,
+      "cut_losers": 50,
+      "cut_winners": 0,
+      "kept": 5399,
+      "triggered": 50
+    },
+    {
+      "hold_min": 48,
+      "net": 1889376.42,
+      "delta": 39393.42,
+      "cut_losers": 49,
+      "cut_winners": 0,
+      "kept": 5400,
+      "triggered": 49
+    },
+    {
+      "hold_min": 49,
+      "net": 1888217.09,
+      "delta": 38234.09,
+      "cut_losers": 48,
+      "cut_winners": 0,
+      "kept": 5401,
+      "triggered": 48
+    },
+    {
+      "hold_min": 50,
+      "net": 1887068.2,
+      "delta": 37085.2,
+      "cut_losers": 47,
+      "cut_winners": 0,
+      "kept": 5402,
+      "triggered": 47
+    },
+    {
+      "hold_min": 51,
+      "net": 1885980.27,
+      "delta": 35997.27,
+      "cut_losers": 46,
+      "cut_winners": 0,
+      "kept": 5403,
+      "triggered": 46
+    },
+    {
+      "hold_min": 52,
+      "net": 1884928.26,
+      "delta": 34945.26,
+      "cut_losers": 45,
+      "cut_winners": 0,
+      "kept": 5404,
+      "triggered": 45
+    },
+    {
+      "hold_min": 53,
+      "net": 1883886.21,
+      "delta": 33903.21,
+      "cut_losers": 45,
+      "cut_winners": 0,
+      "kept": 5404,
+      "triggered": 45
+    },
+    {
+      "hold_min": 54,
+      "net": 1882908.91,
+      "delta": 32925.91,
+      "cut_losers": 43,
+      "cut_winners": 0,
+      "kept": 5406,
+      "triggered": 43
+    },
+    {
+      "hold_min": 55,
+      "net": 1882025.25,
+      "delta": 32042.25,
+      "cut_losers": 40,
+      "cut_winners": 0,
+      "kept": 5409,
+      "triggered": 40
+    },
+    {
+      "hold_min": 56,
+      "net": 1881173.48,
+      "delta": 31190.48,
+      "cut_losers": 40,
+      "cut_winners": 0,
+      "kept": 5409,
+      "triggered": 40
+    },
+    {
+      "hold_min": 57,
+      "net": 1880396.02,
+      "delta": 30413.02,
+      "cut_losers": 38,
+      "cut_winners": 0,
+      "kept": 5411,
+      "triggered": 38
+    },
+    {
+      "hold_min": 58,
+      "net": 1879715.51,
+      "delta": 29732.51,
+      "cut_losers": 38,
+      "cut_winners": 0,
+      "kept": 5411,
+      "triggered": 38
+    },
+    {
+      "hold_min": 59,
+      "net": 1879042.8,
+      "delta": 29059.8,
+      "cut_losers": 37,
+      "cut_winners": 0,
+      "kept": 5412,
+      "triggered": 37
+    },
+    {
+      "hold_min": 60,
+      "net": 1878431.44,
+      "delta": 28448.44,
+      "cut_losers": 36,
+      "cut_winners": 0,
+      "kept": 5413,
+      "triggered": 36
+    }
+  ]
+}

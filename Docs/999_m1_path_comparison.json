@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "generated": "2026-05-25T03:05:46",
+    "m1_file": "Data\\XAUUSD\\dukascopy\\XAUUSD_M1_merged.csv",
+    "m1_bars": 353083,
+    "m1_range_utc": [
+      "2025-05-25 22:00:00",
+      "2026-05-22 20:59:00"
+    ],
+    "tz_offset_hours": 3,
+    "calibration": {
+      "offset_hours": 3,
+      "median_err": 0.76,
+      "candidates": [
+        {
+          "offset_hours": -1,
+          "median_err": 9.59,
+          "samples": 200
+        },
+        {
+          "offset_hours": 0,
+          "median_err": 15.51,
+          "samples": 200
+        },
+        {
+          "offset_hours": 1,
+          "median_err": 15.74,
+          "samples": 200
+        },
+        {
+          "offset_hours": 2,
+          "median_err": 7.425,
+          "samples": 200
+        },
+        {
+          "offset_hours": 3,
+          "median_err": 0.76,
+          "samples": 200
+        },
+        {
+          "offset_hours": 4,
+          "median_err": 6.245,
+          "samples": 200
+        },
+        {
+          "offset_hours": 5,
+          "median_err": 15.835,
+          "samples": 200
+        }
+      ]
+    },
+    "calibration_median_err": 0.76
+  },
+  "periods": [
+    {
+      "label": "ex-5/19 (6日)",
+      "trades": 5449,
+      "period_days": 6,
+      "scenarios": {
+        "baseline_linear": {
+          "net_1x": 1848090.0,
+          "hfm_004": 1042692.38,
+          "copied": 5449,
+          "time_cuts": 0,
+          "skipped_cap": 0,
+          "hfm_with_spread": 1099449.81
+        },
+        "full_linear": {
+          "net_1x": 905162.45,
+          "hfm_004": 510692.65,
+          "copied": 5073,
+          "time_cuts": 1538,
+          "skipped_cap": 376,
+          "hfm_with_spread": 567450.08
+        },
+        "baseline_m1": {
+          "net_1x": 1848090.0,
+          "hfm_004": 1042692.38,
+          "copied": 5449,
+          "time_cuts": 0,
+          "skipped_cap": 0,
+          "hfm_with_spread": 1099449.81
+        },
+        "full_m1": {
+          "net_1x": -919991.63,
+          "hfm_004": -519059.28,
+          "copied": 5073,
+          "time_cuts": 1579,
+          "skipped_cap": 376,
+          "hfm_with_spread": -462301.85
+        },
+        "full_m1_adverse": {
+          "net_1x": -1657379.41,
+          "hfm_004": -935093.46,
+          "copied": 5073,
+          "time_cuts": 2382,
+          "skipped_cap": 376,
+          "hfm_with_spread": -878336.03
+        },
+        "_meta": {
+          "m1_missing_lookups": 0,
+          "tz_offset_hours": 3
+        }
+      }
+    },
+    {
+      "label": "5/19 暴落日",
+      "trades": 1210,
+      "period_days": 1,
+      "scenarios": {
+        "baseline_linear": {
+          "net_1x": -5715778.0,
+          "hfm_004": -3224841.95,
+          "copied": 1210,
+          "time_cuts": 0,
+          "skipped_cap": 0,
+          "hfm_with_spread": -3215382.38
+        },
+        "full_linear": {
+          "net_1x": 202569.39,
+          "hfm_004": 114289.65,
+          "copied": 1128,
+          "time_cuts": 332,
+          "skipped_cap": 82,
+          "hfm_with_spread": 123749.22
+        },
+        "baseline_m1": {
+          "net_1x": -5715778.0,
+          "hfm_004": -3224841.95,
+          "copied": 1210,
+          "time_cuts": 0,
+          "skipped_cap": 0,
+          "hfm_with_spread": -3215382.38
+        },
+        "full_m1": {
+          "net_1x": -149685.31,
+          "hfm_004": -84452.45,
+          "copied": 1128,
+          "time_cuts": 338,
+          "skipped_cap": 82,
+          "hfm_with_spread": -74992.88
+        },
+        "full_m1_adverse": {
+          "net_1x": -318451.76,
+          "hfm_004": -179670.48,
+          "copied": 1128,
+          "time_cuts": 508,
+          "skipped_cap": 82,
+          "hfm_with_spread": -170210.91
+        },
+        "_meta": {
+          "m1_missing_lookups": 0,
+          "tz_offset_hours": 3
+        }
+      }
+    }
+  ],
+  "interpretation": "- ex-5/19 Handoff完全: 線形 HFM **510,693** → M1 **-519,059**（差 -1,029,752）。\n- 5/19 暴落日: 線形 **114,290** → M1 **-84,452**（差 -198,742）。\n- M1不利足（損切判定にローソー/ハイ使用）: ex-5/19 **-935,093**, 5/19 **-179,670**。\n- M1データ欠落時は線形にフォールバック（本実行: 0 lookups）。"
+}

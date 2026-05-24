@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "source": "999.htm",
+    "exclude": "2026-05-19",
+    "trades": 5449,
+    "days": 6,
+    "hold_min": 1,
+    "source_lot_max": 0.03,
+    "generated": "2026-05-25T03:04:28"
+  },
+  "baseline_source_net": 1849983.0,
+  "baseline_daily_avg": 308330.0,
+  "reference_source_timecut_only": 4183349.96,
+  "lot_cap_analysis": {
+    "top_lots": [
+      {
+        "lot": 0.01,
+        "count": 4259
+      },
+      {
+        "lot": 0.02,
+        "count": 521
+      },
+      {
+        "lot": 0.03,
+        "count": 293
+      },
+      {
+        "lot": 0.05,
+        "count": 155
+      },
+      {
+        "lot": 0.08,
+        "count": 79
+      },
+      {
+        "lot": 0.13,
+        "count": 54
+      },
+      {
+        "lot": 0.21,
+        "count": 35
+      },
+      {
+        "lot": 0.34,
+        "count": 22
+      },
+      {
+        "lot": 0.55,
+        "count": 12
+      },
+      {
+        "lot": 0.89,
+        "count": 7
+      },
+      {
+        "lot": 1.44,
+        "count": 6
+      },
+      {
+        "lot": 2.33,
+        "count": 3
+      },
+      {
+        "lot": 3.77,
+        "count": 1
+      },
+      {
+        "lot": 6.1,
+        "count": 1
+      },
+      {
+        "lot": 9.87,
+        "count": 1
+      }
+    ],
+    "over_cap_count": 376,
+    "over_cap_profit": 2182359.0,
+    "over_cap_loss": -1441037.0,
+    "within_cap_count": 5073,
+    "within_cap_profit": -332376.0
+  },
+  "source_scale": {
+    "baseline_1x": {
+      "copied_trades": 5449,
+      "skipped_lot_cap": 0,
+      "skipped_blocked_key": 0,
+      "skipped_lot_cap_profit": 0.0,
+      "time_cuts": 0,
+      "sync_closes": 5435,
+      "spread_total": 0.0,
+      "friction_total": 0.0,
+      "gross_scaled_pnl": 1848090.0,
+      "net": 1848090.0,
+      "realized_count": 5435
+    },
+    "lotcap_1x": {
+      "copied_trades": 5073,
+      "skipped_lot_cap": 376,
+      "skipped_blocked_key": 0,
+      "skipped_lot_cap_profit": 2182359.0,
+      "time_cuts": 0,
+      "sync_closes": 5059,
+      "spread_total": 0.0,
+      "friction_total": 0.0,
+      "gross_scaled_pnl": -334269.0,
+      "net": -334269.0,
+      "realized_count": 5059
+    },
+    "timecut_1x": {
+      "copied_trades": 5449,
+      "skipped_lot_cap": 0,
+      "skipped_blocked_key": 0,
+      "skipped_lot_cap_profit": 0.0,
+      "time_cuts": 1667,
+      "sync_closes": 3768,
+      "spread_total": 0.0,
+      "friction_total": 0.0,
+      "gross_scaled_pnl": 4181456.96,
+      "net": 4181456.96,
+      "realized_count": 5435
+    },
+    "full_1x": {
+      "copied_trades": 5073,
+      "skipped_lot_cap": 376,
+      "skipped_blocked_key": 0,
+      "skipped_lot_cap_profit": 2182359.0,
+      "time_cuts": 1538,
+      "sync_closes": 3521,
+      "spread_total": 0.0,
+      "friction_total": 0.0,
+      "gross_scaled_pnl": 905162.45,
+      "net": 905162.45,
+      "realized_count": 5059
+    }
+  },
+  "hfm_scale": {
+    "baseline_004": {
+      "net": 1042691.04,
+      "hfm_core": 1042691.04,
+      "spread_bonus": 56757.43,
+      "net_with_spread": 1099448.47,
+      "daily_avg": 173782.0,
+      "copied_trades": 5449,
+      "time_cuts": 0,
+      "skipped_lot_cap": 0,
+      "skipped_lot_cap_profit": 0.0,
+      "source_copy_net_1x": 1848090.0
+    },
+    "lotcap_004": {
+      "net": -188594.33,
+      "hfm_core": -188594.33,
+      "spread_bonus": 56757.43,
+      "net_with_spread": -131836.9,
+      "daily_avg": -31432.0,
+      "copied_trades": 5073,
+      "time_cuts": 0,
+      "skipped_lot_cap": 376,
+      "skipped_lot_cap_profit": 2182359.0,
+      "source_copy_net_1x": -334269.0
+    },
+    "timecut_004": {
+      "net": 2359174.99,
+      "hfm_core": 2359174.99,
+      "spread_bonus": 56757.43,
+      "net_with_spread": 2415932.42,
+      "daily_avg": 393196.0,
+      "copied_trades": 5449,
+      "time_cuts": 1667,
+      "skipped_lot_cap": 0,
+      "skipped_lot_cap_profit": 0.0,
+      "source_copy_net_1x": 4181456.96
+    },
+    "full_004": {
+      "net": 510692.0,
+      "hfm_core": 510692.0,
+      "spread_bonus": 56757.43,
+      "net_with_spread": 567449.43,
+      "daily_avg": 85115.0,
+      "copied_trades": 5073,
+      "time_cuts": 1538,
+      "skipped_lot_cap": 376,
+      "skipped_lot_cap_profit": 2182359.0,
+      "source_copy_net_1x": 905162.45
+    },
+    "full_friction_004": {
+      "net": 484058.36,
+      "hfm_core": 484058.36,
+      "spread_bonus": 56757.43,
+      "net_with_spread": 567449.43,
+      "daily_avg": 80676.0,
+      "copied_trades": 5073,
+      "time_cuts": 1538,
+      "skipped_lot_cap": 376,
+      "skipped_lot_cap_profit": 2182359.0,
+      "source_copy_net_1x": 905162.45,
+      "friction_total_1x": 47206.077884687744
+    },
+    "full_stress25_004": {
+      "net": 409166.51,
+      "hfm_core": 409166.51,
+      "daily_avg": 68194.0,
+      "copied_trades": 5073
+    }
+  },
+  "hfm_lot_grid": [
+    {
+      "micro_lot": 0.01,
+      "net": 127673.0,
+      "net_with_spread": 141862.36,
+      "daily_avg": 21279.0,
+      "copied_trades": 5073
+    },
+    {
+      "micro_lot": 0.02,
+      "net": 255346.0,
+      "net_with_spread": 283724.71,
+      "daily_avg": 42558.0,
+      "copied_trades": 5073
+    },
+    {
+      "micro_lot": 0.03,
+      "net": 383019.0,
+      "net_with_spread": 425587.07,
+      "daily_avg": 63836.0,
+      "copied_trades": 5073
+    },
+    {
+      "micro_lot": 0.04,
+      "net": 510692.0,
+      "net_with_spread": 567449.43,
+      "daily_avg": 85115.0,
+      "copied_trades": 5073
+    },
+    {
+      "micro_lot": 0.05,
+      "net": 638365.0,
+      "net_with_spread": 709311.79,
+      "daily_avg": 106394.0,
+      "copied_trades": 5073
+    },
+    {
+      "micro_lot": 0.1,
+      "net": 1276730.0,
+      "net_with_spread": 1418623.57,
+      "daily_avg": 212788.0,
+      "copied_trades": 5073
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-05-13",
+      "trades": 245,
+      "base_source": 45100.0,
+      "copy_net": 36378.0,
+      "copy_trades": 236
+    },
+    {
+      "date": "2026-05-14",
+      "trades": 875,
+      "base_source": 267732.0,
+      "copy_net": 147096.0,
+      "copy_trades": 803
+    },
+    {
+      "date": "2026-05-15",
+      "trades": 1298,
+      "base_source": 467665.0,
+      "copy_net": 207863.0,
+      "copy_trades": 1197
+    },
+    {
+      "date": "2026-05-18",
+      "trades": 1620,
+      "base_source": 470664.0,
+      "copy_net": 282819.0,
+      "copy_trades": 1515
+    },
+    {
+      "date": "2026-05-20",
+      "trades": 1139,
+      "base_source": 494026.0,
+      "copy_net": 184976.0,
+      "copy_trades": 1056
+    },
+    {
+      "date": "2026-05-21",
+      "trades": 272,
+      "base_source": 104796.0,
+      "copy_net": 46038.0,
+      "copy_trades": 249
+    }
+  ],
+  "hfm_calibration": {
+    "factor": 0.14105,
+    "formula": "HFM = XM_1x_copy × (micro/0.01) × factor",
+    "calibrated_from": "Handoff 127,673 @ 0.01 micro / full_1x"
+  },
+  "handoff_reference": {
+    "hfm_004_7d": 510692.0,
+    "hfm_004_daily": 72956,
+    "hfm_001_7d": 127673.0,
+    "spread_004_7d": 66217.0
+  }
+}

@@ -1,0 +1,619 @@
+{
+  "meta": {
+    "date": "2026-05-19",
+    "trades": 1210,
+    "generated": "2026-05-25T03:04:32"
+  },
+  "source_baseline": -5714214.0,
+  "max_concurrent": 19,
+  "lot": {
+    "over_cap_count": 82,
+    "over_cap_profit": -5641919.0,
+    "top_over_cap": [
+      [
+        0.05,
+        34
+      ],
+      [
+        0.08,
+        15
+      ],
+      [
+        0.13,
+        6
+      ],
+      [
+        0.21,
+        5
+      ],
+      [
+        0.34,
+        4
+      ],
+      [
+        0.55,
+        3
+      ],
+      [
+        0.89,
+        3
+      ],
+      [
+        1.44,
+        3
+      ],
+      [
+        10.0,
+        3
+      ],
+      [
+        2.33,
+        2
+      ]
+    ]
+  },
+  "scenarios": {
+    "baseline": {
+      "net_1x": -5715778.0,
+      "hfm_004": -3224841.95,
+      "hfm_with_spread": -3215382.38,
+      "spread_bonus": 9459.57,
+      "copied": 1210,
+      "time_cuts": 0,
+      "skipped_cap": 0,
+      "skipped_cap_profit": 0.0
+    },
+    "lotcap": {
+      "net_1x": -73859.0,
+      "hfm_004": -41671.25,
+      "hfm_with_spread": -32211.68,
+      "spread_bonus": 9459.57,
+      "copied": 1128,
+      "time_cuts": 0,
+      "skipped_cap": 82,
+      "skipped_cap_profit": -5641919.0
+    },
+    "timecut": {
+      "net_1x": -4150177.92,
+      "hfm_004": -2341530.38,
+      "hfm_with_spread": -2332070.81,
+      "spread_bonus": 9459.57,
+      "copied": 1210,
+      "time_cuts": 360,
+      "skipped_cap": 0,
+      "skipped_cap_profit": 0.0
+    },
+    "full": {
+      "net_1x": 202569.39,
+      "hfm_004": 114289.65,
+      "hfm_with_spread": 123749.22,
+      "spread_bonus": 9459.57,
+      "copied": 1128,
+      "time_cuts": 332,
+      "skipped_cap": 82,
+      "skipped_cap_profit": -5641919.0
+    }
+  },
+  "hourly_source": [
+    {
+      "hour": 1,
+      "opens": 15,
+      "source_profit": -150271.0,
+      "max_lot": 0.55,
+      "over_cap": 3
+    },
+    {
+      "hour": 2,
+      "opens": 14,
+      "source_profit": 58761.0,
+      "max_lot": 2.33,
+      "over_cap": 3
+    },
+    {
+      "hour": 3,
+      "opens": 69,
+      "source_profit": 401087.0,
+      "max_lot": 3.77,
+      "over_cap": 3
+    },
+    {
+      "hour": 4,
+      "opens": 77,
+      "source_profit": 19163.0,
+      "max_lot": 0.08,
+      "over_cap": 5
+    },
+    {
+      "hour": 5,
+      "opens": 48,
+      "source_profit": 12074.0,
+      "max_lot": 0.05,
+      "over_cap": 2
+    },
+    {
+      "hour": 6,
+      "opens": 32,
+      "source_profit": -896.0,
+      "max_lot": 0.03,
+      "over_cap": 0
+    },
+    {
+      "hour": 7,
+      "opens": 16,
+      "source_profit": 8726.0,
+      "max_lot": 0.08,
+      "over_cap": 2
+    },
+    {
+      "hour": 8,
+      "opens": 65,
+      "source_profit": 10142.0,
+      "max_lot": 0.05,
+      "over_cap": 1
+    },
+    {
+      "hour": 9,
+      "opens": 57,
+      "source_profit": 12273.0,
+      "max_lot": 0.08,
+      "over_cap": 2
+    },
+    {
+      "hour": 10,
+      "opens": 45,
+      "source_profit": 7645.0,
+      "max_lot": 0.05,
+      "over_cap": 2
+    },
+    {
+      "hour": 11,
+      "opens": 41,
+      "source_profit": 12587.0,
+      "max_lot": 0.21,
+      "over_cap": 4
+    },
+    {
+      "hour": 12,
+      "opens": 28,
+      "source_profit": 5334.0,
+      "max_lot": 0.03,
+      "over_cap": 0
+    },
+    {
+      "hour": 13,
+      "opens": 50,
+      "source_profit": 5119.0,
+      "max_lot": 0.08,
+      "over_cap": 3
+    },
+    {
+      "hour": 14,
+      "opens": 27,
+      "source_profit": 17140.0,
+      "max_lot": 0.13,
+      "over_cap": 2
+    },
+    {
+      "hour": 15,
+      "opens": 47,
+      "source_profit": 2414.0,
+      "max_lot": 0.08,
+      "over_cap": 2
+    },
+    {
+      "hour": 16,
+      "opens": 253,
+      "source_profit": -6086453.0,
+      "max_lot": 10.0,
+      "over_cap": 32
+    },
+    {
+      "hour": 17,
+      "opens": 156,
+      "source_profit": 28493.0,
+      "max_lot": 0.08,
+      "over_cap": 5
+    },
+    {
+      "hour": 18,
+      "opens": 56,
+      "source_profit": 14378.0,
+      "max_lot": 0.05,
+      "over_cap": 3
+    },
+    {
+      "hour": 19,
+      "opens": 37,
+      "source_profit": 6827.0,
+      "max_lot": 0.05,
+      "over_cap": 2
+    },
+    {
+      "hour": 20,
+      "opens": 20,
+      "source_profit": -583.0,
+      "max_lot": 0.02,
+      "over_cap": 0
+    },
+    {
+      "hour": 21,
+      "opens": 24,
+      "source_profit": 6927.0,
+      "max_lot": 0.05,
+      "over_cap": 1
+    },
+    {
+      "hour": 22,
+      "opens": 26,
+      "source_profit": -72053.0,
+      "max_lot": 0.08,
+      "over_cap": 4
+    },
+    {
+      "hour": 23,
+      "opens": 7,
+      "source_profit": -33048.0,
+      "max_lot": 0.13,
+      "over_cap": 1
+    }
+  ],
+  "hourly_full": [
+    {
+      "hour": 1,
+      "opens": 15,
+      "source_profit": -150271.0,
+      "copy_1x": 1866.61,
+      "hfm_004": 1053.0,
+      "time_cuts": 3,
+      "skipped_cap": 3
+    },
+    {
+      "hour": 2,
+      "opens": 14,
+      "source_profit": 58761.0,
+      "copy_1x": 3706.06,
+      "hfm_004": 2091.0,
+      "time_cuts": 2,
+      "skipped_cap": 3
+    },
+    {
+      "hour": 3,
+      "opens": 69,
+      "source_profit": 401087.0,
+      "copy_1x": 12692.73,
+      "hfm_004": 7161.0,
+      "time_cuts": 20,
+      "skipped_cap": 3
+    },
+    {
+      "hour": 4,
+      "opens": 77,
+      "source_profit": 19163.0,
+      "copy_1x": 12254.71,
+      "hfm_004": 6914.0,
+      "time_cuts": 24,
+      "skipped_cap": 5
+    },
+    {
+      "hour": 5,
+      "opens": 48,
+      "source_profit": 12074.0,
+      "copy_1x": 10771.44,
+      "hfm_004": 6077.0,
+      "time_cuts": 14,
+      "skipped_cap": 2
+    },
+    {
+      "hour": 6,
+      "opens": 32,
+      "source_profit": -896.0,
+      "copy_1x": 5729.12,
+      "hfm_004": 3232.0,
+      "time_cuts": 11,
+      "skipped_cap": 0
+    },
+    {
+      "hour": 7,
+      "opens": 16,
+      "source_profit": 8726.0,
+      "copy_1x": 2073.93,
+      "hfm_004": 1170.0,
+      "time_cuts": 6,
+      "skipped_cap": 2
+    },
+    {
+      "hour": 8,
+      "opens": 65,
+      "source_profit": 10142.0,
+      "copy_1x": 14324.25,
+      "hfm_004": 8082.0,
+      "time_cuts": 20,
+      "skipped_cap": 1
+    },
+    {
+      "hour": 9,
+      "opens": 57,
+      "source_profit": 12273.0,
+      "copy_1x": 12350.22,
+      "hfm_004": 6968.0,
+      "time_cuts": 18,
+      "skipped_cap": 2
+    },
+    {
+      "hour": 10,
+      "opens": 45,
+      "source_profit": 7645.0,
+      "copy_1x": 9706.3,
+      "hfm_004": 5476.0,
+      "time_cuts": 14,
+      "skipped_cap": 2
+    },
+    {
+      "hour": 11,
+      "opens": 41,
+      "source_profit": 12587.0,
+      "copy_1x": 5907.43,
+      "hfm_004": 3333.0,
+      "time_cuts": 10,
+      "skipped_cap": 4
+    },
+    {
+      "hour": 12,
+      "opens": 28,
+      "source_profit": 5334.0,
+      "copy_1x": 8143.1,
+      "hfm_004": 4594.0,
+      "time_cuts": 10,
+      "skipped_cap": 0
+    },
+    {
+      "hour": 13,
+      "opens": 50,
+      "source_profit": 5119.0,
+      "copy_1x": 8210.98,
+      "hfm_004": 4633.0,
+      "time_cuts": 14,
+      "skipped_cap": 3
+    },
+    {
+      "hour": 14,
+      "opens": 27,
+      "source_profit": 17140.0,
+      "copy_1x": 5845.56,
+      "hfm_004": 3298.0,
+      "time_cuts": 8,
+      "skipped_cap": 2
+    },
+    {
+      "hour": 15,
+      "opens": 47,
+      "source_profit": 2414.0,
+      "copy_1x": 7415.61,
+      "hfm_004": 4184.0,
+      "time_cuts": 17,
+      "skipped_cap": 2
+    },
+    {
+      "hour": 16,
+      "opens": 253,
+      "source_profit": -6086453.0,
+      "copy_1x": 24207.6,
+      "hfm_004": 13658.0,
+      "time_cuts": 44,
+      "skipped_cap": 32
+    },
+    {
+      "hour": 17,
+      "opens": 156,
+      "source_profit": 28493.0,
+      "copy_1x": 27400.47,
+      "hfm_004": 15459.0,
+      "time_cuts": 43,
+      "skipped_cap": 5
+    },
+    {
+      "hour": 18,
+      "opens": 56,
+      "source_profit": 14378.0,
+      "copy_1x": 11428.96,
+      "hfm_004": 6448.0,
+      "time_cuts": 16,
+      "skipped_cap": 3
+    },
+    {
+      "hour": 19,
+      "opens": 37,
+      "source_profit": 6827.0,
+      "copy_1x": 5720.9,
+      "hfm_004": 3228.0,
+      "time_cuts": 12,
+      "skipped_cap": 2
+    },
+    {
+      "hour": 20,
+      "opens": 20,
+      "source_profit": -583.0,
+      "copy_1x": 3105.19,
+      "hfm_004": 1752.0,
+      "time_cuts": 9,
+      "skipped_cap": 0
+    },
+    {
+      "hour": 21,
+      "opens": 24,
+      "source_profit": 6927.0,
+      "copy_1x": 5508.39,
+      "hfm_004": 3108.0,
+      "time_cuts": 6,
+      "skipped_cap": 1
+    },
+    {
+      "hour": 22,
+      "opens": 26,
+      "source_profit": -72053.0,
+      "copy_1x": 2342.51,
+      "hfm_004": 1322.0,
+      "time_cuts": 10,
+      "skipped_cap": 4
+    },
+    {
+      "hour": 23,
+      "opens": 7,
+      "source_profit": -33048.0,
+      "copy_1x": 1857.3,
+      "hfm_004": 1048.0,
+      "time_cuts": 1,
+      "skipped_cap": 1
+    }
+  ],
+  "crash_window": {
+    "source_profit": -6193350.0,
+    "trade_count": 63,
+    "baseline": {
+      "net_1x": -6194497.0,
+      "hfm_004": -3494935.21
+    },
+    "full": {
+      "net_1x": 875.41,
+      "hfm_004": 493.91
+    }
+  },
+  "worst": [
+    {
+      "ticket": "251460033",
+      "open": "16:31:22",
+      "close": "16:31:24",
+      "type": "buy",
+      "lot": 10.0,
+      "profit": -965992.0,
+      "dur_sec": 2
+    },
+    {
+      "ticket": "251459956",
+      "open": "16:31:22",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 6.1,
+      "profit": -920286.0,
+      "dur_sec": 3
+    },
+    {
+      "ticket": "251460023",
+      "open": "16:31:22",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 9.87,
+      "profit": -840341.0,
+      "dur_sec": 3
+    },
+    {
+      "ticket": "251459896",
+      "open": "16:31:18",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 3.77,
+      "profit": -734353.0,
+      "dur_sec": 7
+    },
+    {
+      "ticket": "251460042",
+      "open": "16:31:23",
+      "close": "16:31:24",
+      "type": "buy",
+      "lot": 10.0,
+      "profit": -673175.0,
+      "dur_sec": 1
+    },
+    {
+      "ticket": "251459501",
+      "open": "16:30:24",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 2.33,
+      "profit": -590682.0,
+      "dur_sec": 61
+    },
+    {
+      "ticket": "251459083",
+      "open": "16:29:57",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 1.44,
+      "profit": -525013.0,
+      "dur_sec": 88
+    },
+    {
+      "ticket": "251458822",
+      "open": "16:29:16",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 0.89,
+      "profit": -363437.0,
+      "dur_sec": 129
+    },
+    {
+      "ticket": "251458634",
+      "open": "16:29:01",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 0.55,
+      "profit": -252079.0,
+      "dur_sec": 144
+    },
+    {
+      "ticket": "251458094",
+      "open": "16:26:17",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 0.34,
+      "profit": -173524.0,
+      "dur_sec": 308
+    },
+    {
+      "ticket": "251457706",
+      "open": "16:24:51",
+      "close": "16:31:25",
+      "type": "buy",
+      "lot": 0.21,
+      "profit": -118138.0,
+      "dur_sec": 394
+    },
+    {
+      "ticket": "251457368",
+      "open": "16:23:35",
+      "close": "16:31:26",
+      "type": "buy",
+      "lot": 0.13,
+      "profit": -80767.0,
+      "dur_sec": 471
+    },
+    {
+      "ticket": "251361292",
+      "open": "01:39:59",
+      "close": "03:04:09",
+      "type": "sell",
+      "lot": 0.55,
+      "profit": -56971.0,
+      "dur_sec": 5050
+    },
+    {
+      "ticket": "251457089",
+      "open": "16:22:15",
+      "close": "16:31:26",
+      "type": "buy",
+      "lot": 0.08,
+      "profit": -53395.0,
+      "dur_sec": 551
+    },
+    {
+      "ticket": "251362559",
+      "open": "02:01:18",
+      "close": "03:04:08",
+      "type": "sell",
+      "lot": 0.89,
+      "profit": -53023.0,
+      "dur_sec": 3770
+    }
+  ],
+  "interpretation": "- 5/19コピー元実績 **-5,714,214円**。Handoffの-560万より軽い/重いかは決済範囲による。\n- **素コピー** HFM -3,224,842円 → **完全設定** 114,290円（差 +3,339,132）。\n- 0.03上限単体 HFM -41,671円 / 1分損切単体 -2,341,530円。\n- クラッシュ窓16:22-16:31: 元-6,193,350 → 完全設定コピー 494円(HFM)。\n- 1分損切は**秒級の暴落には間に合わない**が、深部ロットスキップと組合せで左テールを削る。"
+}

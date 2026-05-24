@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-05-25T03:05:39",
+  "steps": [
+    {
+      "download": "skipped"
+    },
+    {
+      "m1_path_sim": "ok"
+    }
+  ],
+  "finished_at": "2026-05-25T03:05:46",
+  "outputs": [
+    "Docs/999_copy_hfm_micro_ex0519.md",
+    "Docs/999_sim_may19_copy.md",
+    "Docs/999_m1_path_comparison.md",
+    "Data/XAUUSD/download_summary.json"
+  ]
+}

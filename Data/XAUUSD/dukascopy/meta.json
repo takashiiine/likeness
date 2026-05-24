@@ -1,0 +1,135 @@
+{
+  "source": "Dukascopy chart API",
+  "instrument": "XAU/USD",
+  "interval": "M1",
+  "offer_side": "BID",
+  "requested_start": "2025-05-25 00:00:00",
+  "requested_end": "2026-05-25 23:59:59",
+  "downloaded_at": "2026-05-25T03:00:35",
+  "merged_file": "Data\\XAUUSD\\dukascopy\\XAUUSD_M1_merged.csv",
+  "mt4_copy": "Data\\XAUUSD\\mt4\\XAUUSD_M1_merged.csv",
+  "merged": {
+    "bars": 353083,
+    "from": "2025-05-25 22:00:00",
+    "to": "2026-05-22 20:59:00"
+  },
+  "chunks": [
+    {
+      "chunk": "2025-05",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-05.csv",
+      "bars": 6749,
+      "from": "2025-05-25 22:00:00",
+      "to": "2025-05-30 20:59:00",
+      "seconds": 3.4,
+      "skipped": false
+    },
+    {
+      "chunk": "2025-06",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-06.csv",
+      "bars": 28469,
+      "from": "2025-06-01 22:00:00",
+      "to": "2025-06-30 14:59:00",
+      "seconds": 5.4,
+      "skipped": false
+    },
+    {
+      "chunk": "2025-07",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-07.csv",
+      "bars": 31497,
+      "from": "2025-06-30 15:00:00",
+      "to": "2025-07-31 14:59:00",
+      "seconds": 9.0,
+      "skipped": false
+    },
+    {
+      "chunk": "2025-08",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-08.csv",
+      "bars": 29329,
+      "from": "2025-07-31 15:00:00",
+      "to": "2025-08-29 20:59:00",
+      "seconds": 5.0,
+      "skipped": false
+    },
+    {
+      "chunk": "2025-09",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-09.csv",
+      "bars": 29849,
+      "from": "2025-08-31 22:00:00",
+      "to": "2025-09-30 14:59:00",
+      "seconds": 6.0,
+      "skipped": false
+    },
+    {
+      "chunk": "2025-10",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-10.csv",
+      "bars": 31740,
+      "from": "2025-09-30 15:00:00",
+      "to": "2025-10-31 14:59:00",
+      "seconds": 7.7,
+      "skipped": false
+    },
+    {
+      "chunk": "2025-11",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-11.csv",
+      "bars": 27658,
+      "from": "2025-10-31 15:00:00",
+      "to": "2025-11-28 19:43:00",
+      "seconds": 4.2,
+      "skipped": false
+    },
+    {
+      "chunk": "2025-12",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2025-12.csv",
+      "bars": 29706,
+      "from": "2025-11-30 23:00:00",
+      "to": "2025-12-31 14:59:00",
+      "seconds": 6.0,
+      "skipped": false
+    },
+    {
+      "chunk": "2026-01",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2026-01.csv",
+      "bars": 29247,
+      "from": "2025-12-31 15:00:00",
+      "to": "2026-01-30 21:59:00",
+      "seconds": 3.8,
+      "skipped": false
+    },
+    {
+      "chunk": "2026-02",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2026-02.csv",
+      "bars": 27430,
+      "from": "2026-02-01 23:06:00",
+      "to": "2026-02-27 21:59:00",
+      "seconds": 4.2,
+      "skipped": false
+    },
+    {
+      "chunk": "2026-03",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2026-03.csv",
+      "bars": 29992,
+      "from": "2026-03-01 23:00:00",
+      "to": "2026-03-31 14:59:00",
+      "seconds": 7.8,
+      "skipped": false
+    },
+    {
+      "chunk": "2026-04",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2026-04.csv",
+      "bars": 28977,
+      "from": "2026-03-31 15:00:00",
+      "to": "2026-04-30 14:59:00",
+      "seconds": 8.4,
+      "skipped": false
+    },
+    {
+      "chunk": "2026-05",
+      "file": "Data\\XAUUSD\\dukascopy\\chunks\\2026-05.csv",
+      "bars": 22440,
+      "from": "2026-04-30 15:00:00",
+      "to": "2026-05-22 20:59:00",
+      "seconds": 6.1,
+      "skipped": false
+    }
+  ]
+}

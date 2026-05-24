@@ -1,0 +1,40 @@
+{
+  "source": "Yahoo Finance chart API",
+  "symbol": "GC=F",
+  "note": "GC=F is COMEX futures; correlate ~99% with spot XAUUSD for sim. For broker-exact M1 use MT4 export.",
+  "downloaded_at": "2026-05-25T02:59:08",
+  "files": [
+    {
+      "file": "Data\\XAUUSD\\yahoo\\GC_F_1d_2y.csv",
+      "interval": "1d",
+      "range": "2y",
+      "bars": 502,
+      "from": "2024-05-24 04:00:00",
+      "to": "2026-05-22 04:00:00"
+    },
+    {
+      "file": "Data\\XAUUSD\\yahoo\\GC_F_1h_1y.csv",
+      "interval": "1h",
+      "range": "1y",
+      "bars": 5699,
+      "from": "2025-05-25 22:00:00",
+      "to": "2026-05-22 20:59:55"
+    },
+    {
+      "file": "Data\\XAUUSD\\yahoo\\GC_F_5m_60d.csv",
+      "interval": "5m",
+      "range": "60d",
+      "bars": 13421,
+      "from": "2026-03-15 22:10:00",
+      "to": "2026-05-22 20:59:55"
+    },
+    {
+      "file": "Data\\XAUUSD\\yahoo\\GC_F_1m_7d.csv",
+      "interval": "1m",
+      "range": "7d",
+      "bars": 6870,
+      "from": "2026-05-17 22:10:00",
+      "to": "2026-05-22 20:59:55"
+    }
+  ]
+}

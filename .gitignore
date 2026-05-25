@@ -1,3 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
 # Large market data (keep README, ignore CSV/ZIP)
 Data/XAUUSD/yahoo/*.csv
 Data/XAUUSD/dukascopy/chunks/*.csv
